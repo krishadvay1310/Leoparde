@@ -1,0 +1,14 @@
+.Leo1{
+
+box-sizing: border-box;
+padding:23px ;
+box-shadow: 2px 2px 2px darkgoldenrod;
+width: 500px;
+border: 7px solid rgb(248, 0, 0);
+height: 500px;
+background-color: darkgoldenrod;
+}
+body{
+
+    background-color: rgb(64, 254, 99);
+}
